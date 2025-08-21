@@ -1,0 +1,16 @@
+AnchorPane {
+    -fx-background-image: url("Assets/texture.jpg");
+}
+
+#top {
+    -fx-background-image: url("Assets/bluetex.jpg");
+}
+
+#bottom {
+    -fx-background-image: url("Assets/bluetex.jpg");
+}
+
+GridPane {
+    -fx-background-image: url("Assets/texture.jpg");
+
+}
